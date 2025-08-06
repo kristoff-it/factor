@@ -1,0 +1,13 @@
+.{
+    .name = .factor,
+    .version = "0.101.0",
+    .minimum_zig_version = "0.15.0-dev.1283+1fcaf90dd",
+    .paths = .{""},
+    .fingerprint = 0xed38ec00cf62a92c,
+    .dependencies = .{
+        .upstream = .{
+            .url = "git+https://github.com/factor/factor#4a2a884b70c37384facff4003d90dcc48e600398",
+            .hash = "N-V-__8AAKwN7wN_FyYLTlFLRhWtG2-Q0NCGQOvjddvI0Id6",
+        },
+    },
+}
